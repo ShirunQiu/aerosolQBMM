@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.3 — 2026-12-21
+
+Metadata-only release aligning the archive checksums and Zenodo DOI across
+the CPC Program Library archive, GitHub release and Zenodo record.
+
+- Updated release version to `1.0.3` and set the pre-reserved Zenodo DOI to
+  `10.5281/zenodo.25476832` before archive packaging.
+- Rebuilt a single release archive (`aerosolQBMM-v1.0.3-source.tar.gz`) for
+  identical upload across Zenodo, GitHub Release and the CPC Program Library.
+- No source-code, tutorial or numerical-result changes.
+
 ## 1.0.2 — 2026-12-18
 
 Fresh release under a new Zenodo DOI after the repository and metadata migration.
